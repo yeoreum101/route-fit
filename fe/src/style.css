@@ -56,6 +56,11 @@ header h1 a.home::before {
     linear-gradient(135deg, var(--brand), #14a38f);
 }
 header p { margin: 0; color: var(--muted); font-size: 14px; }
+header .hours {
+  margin-left: auto; padding: 4px 10px; border-radius: 999px; background: var(--soft);
+  color: var(--sub); font-size: 13px; font-weight: 600; white-space: nowrap;
+}
+header .hours + nav { margin-left: 0; }
 nav { margin-left: auto; display: flex; gap: 4px; padding: 4px; background: var(--soft); border-radius: 12px; }
 nav a { padding: 6px 14px; border-radius: 9px; color: var(--sub); text-decoration: none; font-size: 14px; font-weight: 600; }
 nav a:hover { color: var(--text); }
